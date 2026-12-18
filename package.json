@@ -6,6 +6,8 @@
     "dev": "vite dev --port 3000",
     "build": "vite build",
     "start": "node .output/server/index.mjs",
+    "down": "sudo supervisorctl stop \"daemon-${DAEMON_ID:?set DAEMON_ID to the Forge daemon id}:*\"",
+    "up": "sudo supervisorctl start \"daemon-${DAEMON_ID:?set DAEMON_ID to the Forge daemon id}:*\"",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "test:watch": "vitest",
